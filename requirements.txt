@@ -4,3 +4,4 @@ faiss-cpu
 rank-bm25
 google-genai
 gradio
+pytest
